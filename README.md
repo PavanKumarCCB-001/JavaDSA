@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1390-four-divisors](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1390-four-divisors) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0507-perfect-number) |
+| [1390-four-divisors](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1390-four-divisors) |
 | [2409-count-days-spent-together](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3360-stone-removal-game](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3360-stone-removal-game) |
@@ -226,4 +228,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3364-minimum-positive-sum-subarray) |
+## Prime Factorization
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1390-four-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1390-four-divisors) |
 <!---LeetCode Topics End-->
