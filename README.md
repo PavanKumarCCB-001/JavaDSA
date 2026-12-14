@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0020-valid-parentheses) |
 | [0657-robot-return-to-origin](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0657-robot-return-to-origin) |
 | [0856-score-of-parentheses](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0020-valid-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0856-score-of-parentheses](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0856-score-of-parentheses) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0020-valid-parentheses) |
 | [0856-score-of-parentheses](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
