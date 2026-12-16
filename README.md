@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0268-missing-number) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Linked List
 |  |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
 | [1390-four-divisors](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1390-four-divisors) |
 ## Tree
 |  |
@@ -289,4 +293,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0155-min-stack) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
