@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0507-perfect-number) |
+| [0672-bulb-switcher-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0672-bulb-switcher-ii) |
 | [1390-four-divisors](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1390-four-divisors) |
 | [2409-count-days-spent-together](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Prefix Sum
 |  |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0102-binary-tree-level-order-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0672-bulb-switcher-ii) |
 ## Design
 |  |
 | ------- |
