@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3941-password-strength) |
 ## Backtracking
 |  |
