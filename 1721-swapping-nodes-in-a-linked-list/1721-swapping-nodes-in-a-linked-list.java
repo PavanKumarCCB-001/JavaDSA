@@ -29,15 +29,9 @@ class Solution {
         }
 
         // 3. Perform Swapping in the Array
-        for (int l = 0, r = arr.length - 1; l < arr.length; l++, r--) {
-            int lpos = l + 1;
-            if (lpos == k) {
-                int x = arr[l];
-                arr[l] = arr[r];
-                arr[r] = x;
-                break;
-            }
-        }
+        int x = arr[k-1];
+        arr[k-1] = arr[arr.length-k];
+        arr[arr.length-k] = x;
 
         // 4. Update the Values of Node in LL with the values in the array
         temp = head;
