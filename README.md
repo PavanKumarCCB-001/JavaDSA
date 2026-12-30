@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1800-maximum-ascending-subarray-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2295-replace-elements-in-an-array) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0560-subarray-sum-equals-k) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2295-replace-elements-in-an-array) |
 | [3731-find-missing-elements](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3842-toggle-light-bulbs) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2409-count-days-spent-together](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/3498-reverse-degree-of-a-string) |
