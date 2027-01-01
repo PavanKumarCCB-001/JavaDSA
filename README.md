@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -369,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PavanKumarCCB-001/JavaDSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
